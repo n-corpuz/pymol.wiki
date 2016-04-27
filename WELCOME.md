@@ -1,0 +1,2 @@
+#  NICHOLAS CORPUZ
+Contains script for the visualization of DNA nanotechnology, Hoogosteen Base pairing DNA, calculating the torsional strain, hydrogen bonding, major groove interactions, watson-crick base pairing, PDB import, Mutagenesis, anti-aliasing, movie rendering, distance, protein alignment, DNA strand alignment, 
