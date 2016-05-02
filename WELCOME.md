@@ -3,7 +3,7 @@
 # Supplementary information for: Structural DNA assembly protocol for A Two-Tile Array Constructed from Paranemic Crossover DNA
 Copyright (C) 2016 Nicholas J. Corpuz
 
-## Contains script for the visualization of DNA nanotechnology, Hoogosteen Base pairing DNA, calculating the torsional strain, hydrogen bonding, major groove interactions, watson-crick base pairing, PDB import, Mutagenesis, anti-aliasing, movie rendering, distance, protein alignment, DNA strand alignment, surface rendering, transparency models, fancy helices rendering, and more
+# ## Contains script for the visualization of DNA nanotechnology, Hoogosteen Base pairing DNA, calculating the torsional strain, hydrogen bonding, major groove interactions, watson-crick base pairing, PDB import, Mutagenesis, anti-aliasing, movie rendering, distance, protein alignment, DNA strand alignment, surface rendering, transparency models, fancy helices rendering, and more
 
 `### This program is free software: you can redistribute it and/or modify`
 `### it under the terms of the GNU General Public License as published by`
